@@ -66,4 +66,4 @@ email-automation/
 - Environment variable security
 
 ---
-Built by [KHALIHENNA Ameur](https://github.com/KHALIHENNA-ux) · Open to freelance projects
+Built by [KHALIHENNA Ameur hadad](https://github.com/KHALIHENNA-ux) · Open to freelance projects
